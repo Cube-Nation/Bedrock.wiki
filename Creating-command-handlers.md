@@ -19,3 +19,6 @@ public void execute(BedrockChatSender sender) {
 Each command handler has to have exactly one method that meets these criterias to count as valid.
 
 Theoretically, we now have a working command handler. To be precise, the most minimal one possible.
+
+### Next steps
+* [Using command arguments](https://github.com/Cube-Nation/Bedrock/wiki/Using-command-arguments)
